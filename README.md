@@ -1,5 +1,11 @@
 # lux
 
+[![CI](https://github.com/timzifer/lux/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/lux/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/lux.svg)](https://pkg.go.dev/github.com/timzifer/lux)
+[![Release](https://img.shields.io/github/v/release/timzifer/lux?sort=semver)](https://github.com/timzifer/lux/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/lux)](go.mod)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue.svg)](LICENSING.md)
+
 **lux** is a GPU-accelerated UI framework for Go built on the [Elm architecture](docs/elm-architecture.md).
 It combines a deterministic, single-threaded app loop with a modern rendering stack
 (wgpu/Vulkan/Metal/D3D12) and first-class support for accessibility, animations, and
